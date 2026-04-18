@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iBoard Living — Global Market Research Report 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --violet: #5B21B6;
+    --violet-dark: #3B0764;
+    --violet-mid: #7C3AED;
+    --violet-light: #A78BFA;
+    --violet-pale: #EDE9FE;
+    --yellow: #FBBF24;
+    --yellow-dark: #D97706;
+    --yellow-light: #FDE68A;
+    --yellow-pale: #FFFBEB;
+    --white: #FFFFFF;
+    --gray-50: #F9FAFB;
+    --gray-100: #F3F4F6;
+    --gray-200: #E5E7EB;
+    --gray-300: #D1D5DB;
+    --gray-500: #6B7280;
+    --gray-700: #374151;
+    --gray-800: #1F2937;
+    --gray-900: #111827;
+    --text: #1F2937;
+    --text-light: #6B7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* COVER */
+  .cover {
+    background: linear-gradient(135deg, var(--violet-dark) 0%, var(--violet) 50%, var(--violet-mid) 100%);
+    color: white;
+    padding: 80px 60px 70px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(251,191,36,0.2) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: 40%;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(167,139,250,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .cover-tag {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--yellow);
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .cover h1 {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .cover h1 span { color: var(--yellow); }
+  .cover-sub {
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 40px;
+    max-width: 700px;
+    position: relative;
+    z-index: 1;
+  }
+  .cover-meta {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+  }
+  .cover-meta-item { }
+  .cover-meta-item .label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--yellow-light);
+    margin-bottom: 4px;
+  }
+  .cover-meta-item .value {
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+  }
+  .cover-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(251,191,36,0.15);
+    border: 1px solid rgba(251,191,36,0.3);
+    color: var(--yellow);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* NAVIGATION */
+  .toc-bar {
+    background: var(--violet-dark);
+    padding: 0 60px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .toc-bar::-webkit-scrollbar { display: none; }
+  .toc-bar a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 14px 18px;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .toc-bar a:hover {
+    color: var(--yellow);
+    border-bottom-color: var(--yellow);
+  }
+
+  /* LAYOUT */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 60px;
+  }
+  .section {
+    padding: 70px 0 50px;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .section:last-child { border-bottom: none; }
+
+  /* SECTION HEADERS */
+  .section-number {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--violet-mid);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--violet-dark);
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+  .section-title span { color: var(--yellow-dark); }
+  .section-lead {
+    font-size: 16px;
+    color: var(--gray-500);
+    max-width: 700px;
+    margin-bottom: 40px;
+    font-weight: 300;
+  }
+
+  /* STAT CARDS */
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  .stat-card {
+    background: var(--violet-pale);
+    border: 1px solid rgba(91,33,182,0.15);
+    border-radius: 8px;
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--violet-mid);
+  }
+  .stat-card.yellow::before { background: var(--yellow); }
+  .stat-card.yellow { background: var(--yellow-pale); border-color: rgba(251,191,36,0.3); }
+  .stat-value {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--violet-dark);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .stat-card.yellow .stat-value { color: var(--yellow-dark); }
+  .stat-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--gray-500);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .stat-sub {
+    font-size: 12px;
+    color: var(--gray-500);
+  }
+
+  /* PROSE */
+  .prose h3 {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--violet-dark);
+    margin-top: 32px;
+    margin-bottom: 10px;
+  }
+  .prose h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--violet-mid);
+    margin-top: 24px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 12px;
+  }
+  .prose p {
+    color: var(--gray-700);
+    margin-bottom: 14px;
+    line-height: 1.75;
+  }
+
+  /* CALLOUTS */
+  .callout {
+    background: var(--violet-pale);
+    border-left: 4px solid var(--violet-mid);
+    padding: 20px 24px;
+    border-radius: 0 8px 8px 0;
+    margin: 24px 0;
+  }
+  .callout.yellow {
+    background: var(--yellow-pale);
+    border-left-color: var(--yellow);
+  }
+  .callout.dark {
+    background: var(--violet-dark);
+    border-left-color: var(--yellow);
+    color: white;
+  }
+  .callout.dark p { color: rgba(255,255,255,0.9); }
+  .callout-title {
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--violet-mid);
+    margin-bottom: 8px;
+  }
+  .callout.yellow .callout-title { color: var(--yellow-dark); }
+  .callout.dark .callout-title { color: var(--yellow); }
+  .callout p { margin-bottom: 0; }
+
+  /* TABLES */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+    font-size: 14px;
+  }
+  .data-table thead tr {
+    background: var(--violet-dark);
+    color: white;
+  }
+  .data-table thead th {
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .data-table tbody tr:nth-child(even) { background: var(--gray-50); }
+  .data-table tbody tr:hover { background: var(--violet-pale); }
+  .data-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--gray-700);
+    vertical-align: top;
+  }
+  .data-table td strong { color: var(--gray-900); font-weight: 600; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .badge-green { background: #D1FAE5; color: #065F46; }
+  .badge-yellow { background: var(--yellow-light); color: #92400E; }
+  .badge-violet { background: var(--violet-pale); color: var(--violet-dark); }
+  .badge-red { background: #FEE2E2; color: #991B1B; }
+
+  /* TWO COLUMN */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 30px 0;
+  }
+  .three-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin: 30px 0;
+  }
+
+  /* CARD */
+  .card {
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    padding: 24px;
+  }
+  .card h4 {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--violet-dark);
+    margin-bottom: 10px;
+  }
+  .card p {
+    font-size: 13px;
+    color: var(--gray-500);
+    line-height: 1.6;
+  }
+  .card .card-icon {
+    width: 36px; height: 36px;
+    background: var(--violet-pale);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding-left: 30px;
+    margin: 30px 0;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--violet-mid), var(--yellow));
+  }
+  .timeline-item {
+    position: relative;
+    padding: 0 0 28px 24px;
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -8px; top: 5px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--violet-mid);
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px var(--violet-mid);
+  }
+  .timeline-item.yellow::before { background: var(--yellow); box-shadow: 0 0 0 2px var(--yellow); }
+  .timeline-year {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--violet-mid);
+    margin-bottom: 4px;
+  }
+  .timeline-item.yellow .timeline-year { color: var(--yellow-dark); }
+  .timeline-text {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.65;
+  }
+  .timeline-text strong { color: var(--gray-900); }
+
+  /* RISK GRID */
+  .risk-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .risk-item {
+    padding: 16px 20px;
+    border-radius: 6px;
+    border: 1px solid;
+  }
+  .risk-item.high { background: #FEF2F2; border-color: #FCA5A5; }
+  .risk-item.medium { background: #FFFBEB; border-color: #FCD34D; }
+  .risk-item.low { background: #F0FDF4; border-color: #86EFAC; }
+  .risk-label { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+  .risk-item.high .risk-label { color: #B91C1C; }
+  .risk-item.medium .risk-label { color: #B45309; }
+  .risk-item.low .risk-label { color: #15803D; }
+  .risk-title { font-size: 14px; font-weight: 600; color: var(--gray-800); margin-bottom: 4px; }
+  .risk-desc { font-size: 12px; color: var(--gray-500); line-height: 1.5; }
+
+  /* CITATION */
+  .ref {
+    font-size: 11px;
+    color: var(--violet-mid);
+    font-style: italic;
+  }
+  .ref a { color: var(--violet-mid); text-decoration: underline; }
+
+  /* FOOTER */
+  .footer {
+    background: var(--violet-dark);
+    color: rgba(255,255,255,0.7);
+    padding: 50px 60px;
+    margin-top: 0;
+  }
+  .footer-brand {
+    font-family: 'Roboto Condensed', Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+  }
+  .footer-brand span { color: var(--yellow); }
+  .footer p { font-size: 12px; line-height: 1.6; margin-bottom: 6px; }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    margin-bottom: 40px;
+  }
+  .footer h5 { color: white; font-size: 13px; font-weight: 600; margin-bottom: 16px; }
+  .footer-refs { font-size: 11px; line-height: 2; }
+  .footer-refs a { color: var(--yellow-light); text-decoration: none; }
+  .footer-refs a:hover { text-decoration: underline; }
+  .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 30px 0; }
+  .footer-bottom { font-size: 11px; color: rgba(255,255,255,0.4); }
+
+  /* DIVIDER */
+  .divider { height: 1px; background: var(--gray-200); margin: 30px 0; }
+
+  /* HIGHLIGHT BOX */
+  .highlight-box {
+    background: linear-gradient(135deg, var(--violet-dark), var(--violet-mid));
+    color: white;
+    border-radius: 10px;
+    padding: 32px 36px;
+    margin: 30px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .highlight-box::after {
+    content: '';
+    position: absolute;
+    right: -30px; top: -30px;
+    width: 150px; height: 150px;
+    background: radial-gradient(circle, rgba(251,191,36,0.2) 0%, transparent 60%);
+    border-radius: 50%;
+  }
+  .highlight-box h3 {
+    color: var(--yellow) !important;
+    margin-top: 0 !important;
+    font-size: 18px !important;
+    margin-bottom: 12px !important;
+  }
+  .highlight-box p { color: rgba(255,255,255,0.85); margin-bottom: 0; }
+
+  .model-card {
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 24px 0;
+  }
+  .model-card-header {
+    background: var(--violet);
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .model-card-header.yellow { background: var(--yellow-dark); }
+  .model-card-num {
+    background: rgba(255,255,255,0.2);
+    width: 28px; height: 28px;
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px;
+  }
+  .model-card-title { font-family: 'Roboto Condensed', Arial, sans-serif; font-size: 18px; font-weight: 700; }
+  .model-card-body { padding: 24px; }
+  .model-card-body p { font-size: 14px; color: var(--gray-600); margin-bottom: 12px; }
+  .model-card-body p:last-child { margin-bottom: 0; }
+
+  @media (max-width: 768px) {
+    .cover { padding: 50px 24px; }
+    .cover h1 { font-size: 34px; }
+    .container { padding: 0 24px; }
+    .toc-bar { padding: 0 24px; }
+    .two-col, .three-col, .risk-grid { grid-template-columns: 1fr; }
+    .footer { padding: 40px 24px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+    .stat-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-tag">Comprehensive Market Research Report · April 2025</div>
+  <h1>iBoard <span>Living</span><br>Market Research</h1>
+  <div class="cover-sub">Student Housing as a Service · Relocation Accommodation · PropTech Marketplace · Revenue-Sharing & Commission Model</div>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="label">Scope</div>
+      <div class="value">Global · Asia Pacific · Philippines</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Sectors Covered</div>
+      <div class="value">PBSA · STR · PropTech · RETech · Relocation</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Timeframe</div>
+      <div class="value">2015–2035 (10-Year Historical & Forward View)</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Audience</div>
+      <div class="value">Founders · Investors · Operators</div>
+    </div>
+  </div>
+  <div class="cover-badge">⚑ Prepared for iBoard Living · Strategic Market Intelligence</div>
+</div>
+
+<!-- NAV -->
+<nav class="toc-bar">
+  <a href="#exec-summary">Executive Summary</a>
+  <a href="#global-market">Global Market</a>
+  <a href="#apac">Asia Pacific</a>
+  <a href="#philippines">Philippines</a>
+  <a href="#business-model">Business Models</a>
+  <a href="#proptech">PropTech Layer</a>
+  <a href="#workforce">Workforce Housing</a>
+  <a href="#competition">Competition</a>
+  <a href="#outlook">Outlook & Risks</a>
+  <a href="#references">References</a>
+</nav>
+
+<main>
+
+<!-- EXECUTIVE SUMMARY -->
+<div id="exec-summary" class="section">
+  <div class="container">
+    <div class="section-number">01 · Executive Summary</div>
+    <h2 class="section-title">The Big Picture for <span>iBoard Living</span></h2>
+    <p class="section-lead">A research-backed view of where the student and relocation housing market stands today, where it is going, and how iBoard Living's model fits — globally and locally.</p>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Global Student Housing Market (2025)</div>
+        <div class="stat-value">$13.3B</div>
+        <div class="stat-sub">Expected to reach $21.5B by 2035 at ~4.9% CAGR</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Global PBSA Market (2023)</div>
+        <div class="stat-value">$34.5B</div>
+        <div class="stat-sub">Expected ~$65.8B by 2032 at 7.5% CAGR</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-label">PropTech Market (2025)</div>
+        <div class="stat-value">$47B</div>
+        <div class="stat-sub">Projected $209B by 2035 at ~16% CAGR</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-label">Global Corporate Housing (2024)</div>
+        <div class="stat-value">$20.7B</div>
+        <div class="stat-sub">Projected $38.6B by 2033 at 7.1% CAGR</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Relocation Management Market (2024)</div>
+        <div class="stat-value">$34.2B</div>
+        <div class="stat-sub">Projected $44.3B by 2033 at ~2.9% CAGR</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Int'l Students Globally (2024)</div>
+        <div class="stat-value">6.9M</div>
+        <div class="stat-sub">Projected to exceed 10 million by 2030</div>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      <h3>What This Means for iBoard Living</h3>
+      <p>The convergence of three massive, underpenetrated market forces — the structural PBSA supply shortfall globally, the explosive growth of PropTech platforms, and the rising demand for turnkey relocation solutions — creates a compelling window for an asset-light, technology-enabled, commission-based marketplace model. In the Philippines specifically, over 3.4 million higher education students operate in a market with almost no organized PBSA infrastructure. iBoard Living's Housing as a Service (HaaS) model — connecting landlords, students, and corporates through a managed digital platform — sits at the intersection of all three mega-trends.</p>
+    </div>
+
+    <div class="prose">
+      <p>The global student housing industry has fundamentally transformed over the past decade. What was once a fragmented patchwork of informal boarding houses and university dormitories has evolved — at least in mature markets — into a sophisticated institutional asset class attracting billions in global capital annually. The shift was driven by three things happening simultaneously: universities unable to keep pace with enrollment growth, international student mobility reaching record highs, and a generation of students who demanded more than a mattress and a roof.</p>
+      <p>iBoard Living enters this market at a point of maximum opportunity — particularly in Southeast Asia and the Philippines, where the institutional evolution that transformed student housing in the UK and Australia over the last 20 years is only just beginning. The company's proposed platform model, which earns through revenue sharing and commission rather than owning or developing property, is the right structure for this moment. It minimizes capital risk while capturing the network effects of a marketplace.</p>
+    </div>
+  </div>
+</div>
+
+<!-- GLOBAL MARKET -->
+<div id="global-market" class="section">
+  <div class="container">
+    <div class="section-number">02 · Global Market Landscape</div>
+    <h2 class="section-title">Student Housing &amp; <span>Relocation Globally</span></h2>
+    <p class="section-lead">Ten years of growth, current benchmarks, and the structural forces shaping the next decade.</p>
+
+    <div class="prose">
+      <h3>A Decade of Transformation (2015–2025)</h3>
+      <p>Cast your mind back to 2015. Student housing, outside of US college towns and a handful of UK cities, was still largely an afterthought — informal, fragmented, and mostly invisible to institutional investors. Purpose-Built Student Accommodation (PBSA) as a formal asset class was primarily a UK and US phenomenon. A student arriving in Manila, Ho Chi Minh City, or Bangalore faced essentially the same experience: find a boarding house through word-of-mouth, negotiate informally, and hope for the best.</p>
+      <p>What changed over the subsequent decade was both structural and technological. Globally, higher education enrollment surged — UNESCO reports worldwide participation reached 264 million students in 2025. International mobility accelerated even faster: approximately 6.9 million students studied outside their home countries in 2024, <em>the highest level ever recorded</em>, up from roughly 4.3 million in 2015. That 60% increase in a single decade created sustained demand pressure in major study destinations that universities simply could not absorb through dormitory expansion alone.</p>
+      <p>Meanwhile, institutional capital discovered the sector. In Europe alone, PBSA investments grew from 1.9% to 5.3% of total real estate inflows between 2019 and 2024, according to Hines. In the UK, Knight Frank reported PBSA investments hit £3.87 billion in 2024 — a 14% year-on-year increase. The sector had formally crossed from "alternative" to "core" asset class in mature markets.</p>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Key 2015–2025 Milestone: Market Institutionalization</div>
+      <p>Between 2015 and 2025, PBSA transformed from a niche real estate sub-sector to a recognized institutional-grade asset class in North America, Europe, and Australia. The US now has over 38,000 new PBSA beds delivered in a single year (2024), while the UK's Unite Students entered the FTSE 100 in 2022 — a landmark moment that validated student housing's mainstream investment credentials.</p>
+    </div>
+
+    <div class="prose">
+      <h3>Global Market Segmentation Today</h3>
+      <p>As of 2025, the global student accommodation market (estimated between $12–13.3 billion depending on methodology and scope) breaks down roughly as follows: PBSA holds approximately 43–45% of market value, the Private Rented Sector (PRS) accounts for about 30%, university-owned accommodation covers around 20%, and emerging models — co-living, homestays, and hybrid formats — occupy the remaining 5%. Each segment presents a different opportunity profile for a platform like iBoard Living.</p>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Region</th>
+          <th>Market Share (2025)</th>
+          <th>Dominant Model</th>
+          <th>PBSA Penetration</th>
+          <th>Growth Trajectory</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>North America</strong></td>
+          <td>~41.9%</td>
+          <td>Institutional PBSA + PRS</td>
+          <td>High (~70% in top markets)</td>
+          <td><span class="badge badge-green">Stable/Mature</span></td>
+        </tr>
+        <tr>
+          <td><strong>Europe (UK-led)</strong></td>
+          <td>~30%</td>
+          <td>PBSA + Managed HMO</td>
+          <td>High (UK), Medium (EU)</td>
+          <td><span class="badge badge-green">Steady Growth</span></td>
+        </tr>
+        <tr>
+          <td><strong>Asia Pacific</strong></td>
+          <td>~20–25%</td>
+          <td>Mixed (Australia mature, SE Asia nascent)</td>
+          <td>Low (&lt;15% outside Australia)</td>
+          <td><span class="badge badge-yellow">Fastest Growing</span></td>
+        </tr>
+        <tr>
+          <td><strong>Middle East & Africa</strong></td>
+          <td>~4.4%</td>
+          <td>University-led + Emerging PBSA</td>
+          <td>Very Low</td>
+          <td><span class="badge badge-violet">Emerging</span></td>
+        </tr>
+        <tr>
+          <td><strong>Latin America</strong></td>
+          <td>~3–4%</td>
+          <td>PRS dominated</td>
+          <td>Very Low</td>
+          <td><span class="badge badge-violet">Early Stage</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="prose">
+      <h3>The Corporate Housing & Relocation Layer</h3>
+      <p>Beyond students, the relocation and corporate housing segment represents a parallel and highly complementary opportunity. The global corporate housing market reached USD 20.7 billion in 2024, growing at 7.1% annually and projected to hit USD 38.6 billion by 2033. Meanwhile, the broader relocation management services (RMS) sector was valued at USD 34.24 billion in 2024.</p>
+      <p>The demand engine here is straightforward: multinational companies expanding in Southeast Asia, BPO (Business Process Outsourcing) growth in the Philippines, healthcare worker mobility, and the ongoing normalization of hybrid/remote work arrangements that allow workers to live temporarily in new cities. An accommodation-as-a-service platform that serves students can serve these groups with very little additional infrastructure.</p>
+      <p>The demand for serviced apartments for expats and relocators specifically is anticipated to grow at a CAGR of 18.4% from 2026 to 2033 — among the highest in the entire accommodations industry. Corporate and relocation clients also tend to pay premium rates and have longer booking windows, making them especially attractive from a revenue-per-unit perspective.</p>
+    </div>
+
+    <div class="callout yellow">
+      <div class="callout-title">The STR Parallel</div>
+      <p>The short-term rental (STR) industry, led by platforms like Airbnb and Booking.com, proved that an asset-light, commission-based marketplace could capture enormous value from a fragmented supply base without owning a single property. The student housing and relocation segments represent an STR-style disruption opportunity in an even less digitized and less consolidated market. iBoard Living can essentially be the "Airbnb for students and relocators" — but with managed, longer-term tenancy profiles that reduce churn and improve predictability.</p>
+    </div>
+
+    <div class="prose">
+      <h3>The Technology Inflection Point</h3>
+      <p>One of the most important developments of the past decade has been the maturation of PropTech. The global PropTech market grew from roughly a handful of listing portals in 2015 to a $35–47 billion industry by 2025, with over 9,000 PropTech companies operating worldwide. What's crucial for iBoard Living is that the PropTech stack needed to run a sophisticated accommodation marketplace — digital booking, rent payment processing, property management software, tenant screening, maintenance management — now exists off-the-shelf at a fraction of what it would have cost to build in 2015. The barriers to launching a tech-enabled housing marketplace have never been lower.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ASIA PACIFIC -->
+<div id="apac" class="section">
+  <div class="container">
+    <div class="section-number">03 · Regional Deep Dive</div>
+    <h2 class="section-title">Asia Pacific: <span>The Frontier Market</span></h2>
+    <p class="section-lead">Why Southeast Asia and the broader APAC region is the most dynamic and underpenetrated student housing frontier in the world right now.</p>
+
+    <div class="prose">
+      <p>If you want to find where the global student housing story goes next, look at Asia Pacific. The region is simultaneously the world's largest source of internationally mobile students and, outside Australia, among the most underdeveloped in terms of structured PBSA supply. That mismatch is the essential investment thesis of the entire region.</p>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">APAC PBSA CAGR (2025–2030)</div>
+        <div class="stat-value">8.3%</div>
+        <div class="stat-sub">Faster than any other global region</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">APAC PBSA Student Housing CAGR</div>
+        <div class="stat-value">5.1%</div>
+        <div class="stat-sub">As per Mordor Intelligence 2025–2030 forecast</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-label">India Higher Ed Enrollment</div>
+        <div class="stat-value">43.3M</div>
+        <div class="stat-sub">Largest untapped PBSA market globally</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-label">Australia Int'l Students (2024)</div>
+        <div class="stat-value">1.09M</div>
+        <div class="stat-sub">+15% vs pre-pandemic; vacancy &lt;1%</div>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h3>Australia: The Regional Model to Learn From</h3>
+      <p>Australia is the most institutionally mature PBSA market in Asia Pacific and offers important lessons for operators building in Southeast Asia. Nearly 79,000 PBSA beds are available across Australia's eight state capitals, with international students exceeding 1.09 million in 2024. Yet the market still has structural undersupply — national vacancy rates sit below 1%, and Savills has described a "strong case for outperformance in PBSA rental growth" due to planning and development constraints.</p>
+      <p>The institutional validation of Australian PBSA — marked by Greystar's A$1.6 billion GIC-Wee Hur acquisition in December 2024 — confirms that the sector has transitioned from alternative to core asset class. Yields of 5.5–6.5% significantly outperform domestic residential property (2–3%), which is the fundamental driver of capital flowing into managed student accommodation. This yield advantage is even more pronounced in emerging markets like the Philippines.</p>
+
+      <h3>Southeast Asia: Where the Opportunity Lives</h3>
+      <p>Vietnam, Malaysia, Indonesia, Thailand, and the Philippines collectively host tens of millions of higher education students with almost no institutional PBSA infrastructure to speak of. The Urban Land Institute/PwC Emerging Trends in Real Estate Asia Pacific 2025 report ranked student accommodation as the fourth most popular niche real estate sector in the region — behind data centres, health and wellness, and senior housing — a remarkable leap for an asset class that barely registered a decade ago.</p>
+      <p>The reason Southeast Asia looks so attractive right now is the convergence of factors: a rapidly growing middle class seeking quality education, university campuses unable to house their own students, the rise of regional study mobility (Filipino students going to Singapore, Vietnamese students going to Australia, etc.), and the arrival of international BPO firms that bring relocating professionals requiring quality temporary accommodation.</p>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Higher Ed Students</th>
+          <th>PBSA Status</th>
+          <th>Key Opportunity</th>
+          <th>Risk Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Australia</strong></td>
+          <td>1.6M (incl. 500K+ int'l)</td>
+          <td>Mature, undersupplied</td>
+          <td>Premium & mid-tier expansion</td>
+          <td><span class="badge badge-green">Low</span></td>
+        </tr>
+        <tr>
+          <td><strong>India</strong></td>
+          <td>43.3M</td>
+          <td>Nascent (&lt;5% penetration)</td>
+          <td>Massive scale opportunity</td>
+          <td><span class="badge badge-yellow">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Japan</strong></td>
+          <td>3M+ (188K int'l)</td>
+          <td>Dormitory-led, PBSA growing</td>
+          <td>International student accommodation</td>
+          <td><span class="badge badge-green">Low-Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Philippines</strong></td>
+          <td>~3.5M+</td>
+          <td>Very nascent, no PBSA to speak of</td>
+          <td>First-mover platform advantage</td>
+          <td><span class="badge badge-yellow">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Vietnam</strong></td>
+          <td>2M+</td>
+          <td>State-run, private emerging</td>
+          <td>Private off-campus platform</td>
+          <td><span class="badge badge-yellow">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Indonesia</strong></td>
+          <td>8M+</td>
+          <td>Kost culture, no PBSA</td>
+          <td>Platform aggregation of informal supply</td>
+          <td><span class="badge badge-yellow">Medium-High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Singapore</strong></td>
+          <td>~200K (high int'l share)</td>
+          <td>Co-living dominant; 90% occupancy</td>
+          <td>Premium co-living expansion</td>
+          <td><span class="badge badge-green">Low</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <div class="callout-title">APAC Competitive Dynamics</div>
+      <p>Key players operating across APAC student housing include Mapletree Investments (Singapore), STUHO, Nest Student Housing, Prime Student Living, and My Student Villa. Crucially, there is no dominant Southeast Asian-focused aggregator platform operating across the informal private rental sector — the very gap that iBoard Living is positioned to fill.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PHILIPPINES -->
+<div id="philippines" class="section">
+  <div class="container">
+    <div class="section-number">04 · Local Market Deep Dive</div>
+    <h2 class="section-title">Philippines: <span>The Home Market</span></h2>
+    <p class="section-lead">A market of 3.5 million students, a housing shortage of 6.5 million units nationally, and virtually no organized PBSA infrastructure. The case for iBoard Living locally.</p>
+
+    <div class="prose">
+      <p>The Philippines presents one of the most compelling early-stage student housing market opportunities in all of Southeast Asia. The country has a large, young, and growing student population, a deeply fragmented informal rental market dominated by small landlords with no technology tools, a significant BPO and corporate relocation sector, and a government that is structurally unable to meet housing demand. Yet organized student accommodation platforms are almost entirely absent.</p>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">HEI Students (2019–2020, latest CHED)</div>
+        <div class="stat-value">3.41M</div>
+        <div class="stat-sub">Expected to have grown further post-2020 with education recovery</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">HEIs in the Philippines</div>
+        <div class="stat-value">1,975</div>
+        <div class="stat-sub">87.5% private; 112 state universities and colleges</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-label">National Housing Shortage (2025)</div>
+        <div class="stat-value">6.5M</div>
+        <div class="stat-sub">Units projected to reach 22M by 2040 if unaddressed</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-label">Monthly Rent, 1BR Manila (avg)</div>
+        <div class="stat-value">₱33K</div>
+        <div class="stat-sub">Approx. $680 USD — low vs global peers, creating yield opportunity</div>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h3>The State of Student Housing in the Philippines Today</h3>
+      <p>Walk around University Belt Manila — the dense corridor of universities between Sampaloc and Ermita — and you'll see the reality of Philippine student housing firsthand. Boarding houses (locally called "dormitories" or "bedspacers") are the dominant model: small, often poorly maintained rooms run by individual landlords who may own a single converted house. There are no professional management standards, no digital booking systems, and no organized inspection or tenant protection frameworks.</p>
+      <p>The 1,975 Higher Education Institutions (HEIs) across the Philippines serve over 3.4 million students. The vast majority of these universities either have no on-campus dormitory capacity at all or have facilities that can accommodate only a small fraction of enrolled students. Private institutions — which make up 87.5% of all HEIs — have even less incentive to invest in housing infrastructure when they can focus capital on academic programs.</p>
+      <p>Key university clusters creating demand hubs include Metro Manila (University Belt, UP Diliman in Quezon City, BGC-adjacent schools like DLSU and Ateneo), Cebu City (Cebu Institute of Technology, University of the Philippines Cebu, University of San Carlos), Davao City, and other regional centers. The Philippines has a median age of just 25 and a youth population of approximately 19% aged 15–24 — an enormous and growing pipeline of student housing demand.</p>
+
+      <h3>The Indian Student Factor</h3>
+      <p>One of the most underappreciated dynamics in Philippine student housing is the influx of Indian medical students. The Philippines is the only English-medium MBBS destination globally where foreigners can own condominium units outright (up to 40% of a building's units can be foreign-owned). Approximately 15,000 Indian students — representing 43% of the international student market — study at the Philippines' eight National Medical Commission (NMC)-approved colleges. This segment pays premium rates, tends to stay for 4+ years, and has historically had very limited organized accommodation options. It's a ready-made niche for a managed student housing marketplace.</p>
+
+      <h3>The BPO/Corporate Housing Layer in the Philippines</h3>
+      <p>The Philippines is home to one of the world's largest Business Process Outsourcing (BPO) industries, employing approximately 1.3 million people as of 2024. Major US, UK, and Australian firms regularly relocate employees, regional managers, and trainers to Metro Manila, Cebu, Clark, and Davao. These corporate relocators represent the employee housing extension of iBoard Living's model: they require furnished, professionally managed short-to-medium term accommodation, typically in the ₱25,000–80,000/month range.</p>
+      <p>Metro Manila's condominium market — with a total stock of 162,510 units in CBD areas as of 2024 — is increasingly oversupplied in the premium segment, creating an opportunity for a platform to aggregate quality inventory and match it with corporate relocators, essentially functioning as a managed property syndication layer between idle condo owners and corporate clients.</p>
+
+      <h3>Key Metro Manila University Clusters (Demand Mapping)</h3>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Location</th>
+          <th>Key Universities</th>
+          <th>Estimated Student Pop.</th>
+          <th>Current Accommodation</th>
+          <th>iBoard Opportunity</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>University Belt, Manila</strong></td>
+          <td>FEU, PLM, UE, San Beda, UST (partly)</td>
+          <td>200,000+</td>
+          <td>Boarding houses, bedspacer units</td>
+          <td><span class="badge badge-violet">High — Platform aggregation</span></td>
+        </tr>
+        <tr>
+          <td><strong>Quezon City (UP Campus area)</strong></td>
+          <td>UP Diliman, Ateneo (nearby), Miriam</td>
+          <td>80,000+</td>
+          <td>Mix of dorms + private houses</td>
+          <td><span class="badge badge-violet">High — Managed boarding</span></td>
+        </tr>
+        <tr>
+          <td><strong>Taft Avenue / Malate (DLSU)</strong></td>
+          <td>DLSU, College of Saint Benilde</td>
+          <td>40,000+</td>
+          <td>Condo units, private apartments</td>
+          <td><span class="badge badge-yellow">High — Premium segment</span></td>
+        </tr>
+        <tr>
+          <td><strong>Intramuros / Ermita area</strong></td>
+          <td>Medical schools, Mapua, DLSU-Manila</td>
+          <td>30,000+</td>
+          <td>Boarding houses</td>
+          <td><span class="badge badge-violet">Med–High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cebu City</strong></td>
+          <td>CIT-U, UC, USC, UV Gullas</td>
+          <td>100,000+</td>
+          <td>Informal boarding + condos</td>
+          <td><span class="badge badge-violet">High — Expansion market</span></td>
+        </tr>
+        <tr>
+          <td><strong>Davao City</strong></td>
+          <td>ADDU, UP Mindanao, USEP</td>
+          <td>50,000+</td>
+          <td>Informal boarding</td>
+          <td><span class="badge badge-yellow">Medium — Growth city</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout yellow">
+      <div class="callout-title">The Regulatory Environment</div>
+      <p>The Philippine government's Commission on Higher Education (CHED) does not directly regulate off-campus student housing, which creates both an opportunity and a challenge. There is no mandated standards framework that a platform must comply with, making market entry relatively frictionless. However, it also means there is no government-imposed demand catalyst (like the UK's Decent Homes Standard that pushed students toward PBSA). iBoard Living can, over time, position itself as the de-facto standards-setter — a significant brand and regulatory moat.</p>
+    </div>
+  </div>
+</div>
+
+<!-- BUSINESS MODELS -->
+<div id="business-model" class="section">
+  <div class="container">
+    <div class="section-number">05 · Business Model Analysis</div>
+    <h2 class="section-title">Revenue-Sharing &amp; <span>Commission Architecture</span></h2>
+    <p class="section-lead">How iBoard Living's asset-light model captures value across the student housing and relocation ecosystem — and how comparable models globally have performed.</p>
+
+    <div class="prose">
+      <p>The core of iBoard Living's proposed model is what we'd describe as Housing as a Service (HaaS) with a commission-and-revenue-sharing backbone. Rather than owning or developing property — which requires massive capital, carries balance sheet risk, and takes years to reach scale — the platform earns by connecting supply (landlords, property managers, developers) with demand (students, corporate relocators, employees) and taking a percentage of each transaction.</p>
+      <p>This is the same fundamental architecture that made Airbnb ($75+ billion valuation), Booking.com, and student-specific platforms like Student.com, HousingAnywhere, and Amber Student successful. The asset-light model's power is in network effects: more supply attracts more demand, which attracts more supply, compounding the platform's value without proportional cost growth.</p>
+    </div>
+
+    <div class="model-card">
+      <div class="model-card-header">
+        <div class="model-card-num">1</div>
+        <div class="model-card-title">Core Marketplace Model — Student Housing Platform</div>
+      </div>
+      <div class="model-card-body">
+        <p><strong>How it works:</strong> iBoard Living aggregates listings from landlords (boarding house operators, condo owners, PBSA operators) and presents them to student-searchers through a digital marketplace. When a booking is confirmed, iBoard Living earns a commission (typically 8–15% of the booking value in comparable platforms globally) from either the landlord, the student, or both.</p>
+        <p><strong>Global comparables:</strong> Student.com (UK-founded, global), Amber Student (India-founded, global), HousingAnywhere (Netherlands), and Unilodgers all operate this model. Student.com, for instance, operates in 400+ cities globally and earns landlord-side commissions. In July 2025, Student.com partnered with Lavanda (UK hospitality platform) to expand its global booking network — a sign of continued consolidation and growth in the space.</p>
+        <p><strong>Revenue drivers:</strong> Transaction volume × commission rate × average booking value. In Manila, a student booking a ₱8,000/month bedspacer for 12 months at a 10% commission represents ₱9,600 LTV per booking. At ₱15,000/month with a 10% commission, that's ₱18,000 LTV. A platform with 5,000 active bookings generates ₱48M–₱90M annually from this line alone — before value-added services.</p>
+        <p><strong>Value-added upsells:</strong> Insurance products (tenant insurance), internet service, laundry, cleaning — each generating incremental attachment revenue per tenant.</p>
+      </div>
+    </div>
+
+    <div class="model-card">
+      <div class="model-card-header">
+        <div class="model-card-num">2</div>
+        <div class="model-card-title">Revenue-Sharing Model — Property Management as a Service</div>
+      </div>
+      <div class="model-card-body">
+        <p><strong>How it works:</strong> Rather than a flat commission on individual bookings, iBoard Living enters longer-term management agreements with landlords — typically 15–25% of gross rental revenue in exchange for handling listings, tenant sourcing, payments, maintenance coordination, and occupancy optimization. This is closer to a full-service property management model and produces predictable recurring revenue.</p>
+        <p><strong>Who this works for:</strong> Condo investors who don't want to manage their units, overseas Filipino workers (OFWs) with property back home, and small boarding house operators who lack the time or tools to manage demand digitally. The Philippines has a significant OFW population (over 2 million overseas workers as of recent estimates) many of whom own real estate they cannot personally manage. iBoard Living can serve as their trusted local management agent.</p>
+        <p><strong>Global comparables:</strong> Guesty, Hostaway, and Vacasa in the short-term rental space operate this exact model. In student housing, Campus Living Villages and Yugo (formerly The Student Housing Company) operate property management agreements with universities and private developers. Greystar, the world's largest apartment operator, manages $80+ billion in assets without owning most of them — pure management fee economics.</p>
+        <p><strong>Revenue size:</strong> A portfolio of 500 managed units at an average rental of ₱15,000/month and a 20% management fee generates ₱18M in annual recurring revenue. At 2,000 units, that's ₱72M — a business-scale that's achievable within 3–4 years of focused execution in a single metro area.</p>
+      </div>
+    </div>
+
+    <div class="model-card">
+      <div class="model-card-header yellow">
+        <div class="model-card-num">3</div>
+        <div class="model-card-title">Relocation Accommodation Service — Corporate & Employee Housing</div>
+      </div>
+      <div class="model-card-body">
+        <p><strong>How it works:</strong> Corporate clients (BPO firms, multinationals, HR departments, relocation management companies) pay iBoard Living a service fee or per-booking commission to source, arrange, and manage accommodation for incoming employees. This typically combines the marketplace and property management models with a B2B contract layer — SLA-bound agreements that guarantee availability, quality standards, and invoicing to the company rather than the individual.</p>
+        <p><strong>Why this matters:</strong> Corporate clients represent 3–5× the booking value of individual students (higher room rates, longer stays, faster payment), have procurement processes that lock in volume, and generate recurring revenue with much lower customer acquisition cost once the relationship is established. The demand for expat and relocator-focused serviced accommodation is growing at 18.4% CAGR globally — the fastest sub-segment in the entire market.</p>
+        <p><strong>Philippines BPO context:</strong> The Philippine BPO industry serves major clients including JP Morgan, Accenture, IBM, Amazon, and hundreds of others. New-hire relocation, management trainee programs, regional team deployments, and project-based staff movements all require accommodation solutions. iBoard Living can position as the preferred accommodation partner for BPO HR teams — a B2B SaaS-like recurring relationship with high switching costs.</p>
+        <p><strong>Commission structure:</strong> Typically 10–18% on gross booking value for corporate arrangements, with the potential for a per-head per-day management fee on bulk programs. A contract with a mid-size BPO company relocating 200 employees per year at ₱30,000/month average accommodation for 2 months each represents ₱12M in booking flow — generating ₱1.2–2.1M in platform revenue from a single client relationship.</p>
+      </div>
+    </div>
+
+    <div class="model-card">
+      <div class="model-card-header">
+        <div class="model-card-num">4</div>
+        <div class="model-card-title">SaaS / Subscription Model — Landlord & Property Manager Tools</div>
+      </div>
+      <div class="model-card-body">
+        <p><strong>How it works:</strong> Beyond transactional commissions, iBoard Living can monetize its tech stack by offering subscription-based access to its property management software (PMS), booking engine, tenant management tools, and analytics dashboard as standalone products. Small-to-medium landlords and property managers who don't want to route all their bookings through the iBoard marketplace can still pay a monthly SaaS fee for the tools.</p>
+        <p><strong>Market context:</strong> The global property management software market reached USD 2.69 billion in 2024 and is growing at 4.5% CAGR. In the Philippines, this market is essentially untapped — most small landlords still use WhatsApp groups and paper receipts. A ₱500–2,000/month SaaS tier for individual landlords and ₱5,000–20,000/month for small operators represents a significant recurring revenue stream from customers who may not generate commission revenue otherwise.</p>
+        <p><strong>Adjacent opportunity:</strong> Digital rent payment processing (taking a small transaction fee on rent payments processed through the platform), utility payment facilitation, and tenant screening services (background checks, school enrollment verification) can each add incremental monetization layers on top of the SaaS base.</p>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      <h3>The "Multi-Flywheel" Revenue Architecture</h3>
+      <p>The most defensible version of iBoard Living is one that operates all four models simultaneously, creating interlocking flywheels: the marketplace drives landlord sign-ups → landlords adopt the PMS tool → PMS data improves booking recommendations → better recommendations improve conversion → higher conversion increases commission revenue → revenue funds corporate sales team → corporate clients bring premium inventory demand → premium inventory attracts more landlords. Each element reinforces the others, creating an increasingly difficult-to-replicate competitive position over time.</p>
+    </div>
+
+    <div class="prose">
+      <h3>Commission Rate Benchmarking</h3>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Model</th>
+          <th>Commission Rate</th>
+          <th>Market</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Airbnb</strong></td>
+          <td>Two-sided marketplace (STR)</td>
+          <td>3% host + 14.2% guest avg</td>
+          <td>Global</td>
+        </tr>
+        <tr>
+          <td><strong>Booking.com</strong></td>
+          <td>Landlord-facing commission</td>
+          <td>15–18% of booking value</td>
+          <td>Global</td>
+        </tr>
+        <tr>
+          <td><strong>Student.com</strong></td>
+          <td>PBSA-focused marketplace</td>
+          <td>10–15% (landlord side)</td>
+          <td>Global/PBSA</td>
+        </tr>
+        <tr>
+          <td><strong>HousingAnywhere</strong></td>
+          <td>Private rental marketplace</td>
+          <td>~5% tenant + landlord fee</td>
+          <td>Europe</td>
+        </tr>
+        <tr>
+          <td><strong>Amber Student</strong></td>
+          <td>Student housing aggregator</td>
+          <td>8–12% (operator side)</td>
+          <td>UK/US/India/AU</td>
+        </tr>
+        <tr>
+          <td><strong>Greystar</strong></td>
+          <td>Property management fee</td>
+          <td>4–8% of gross revenue</td>
+          <td>Global institutional</td>
+        </tr>
+        <tr>
+          <td><strong>iBoard Living (Recommended)</strong></td>
+          <td>Hybrid: marketplace + mgmt</td>
+          <td>8–15% marketplace; 15–25% mgmt</td>
+          <td>PH + Regional expansion</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- PROPTECH -->
+<div id="proptech" class="section">
+  <div class="container">
+    <div class="section-number">06 · Technology Layer</div>
+    <h2 class="section-title">PropTech &amp; <span>RETech Platform Architecture</span></h2>
+    <p class="section-lead">The technology stack that powers iBoard Living — and why the platform layer, not the property layer, is where the durable value is built.</p>
+
+    <div class="prose">
+      <p>The global PropTech market in 2025 sits somewhere between $34 billion and $47 billion depending on how broadly you define the category, and it's projected to reach $114–209 billion by 2033–2035 at a CAGR of 13–16%. That kind of growth doesn't happen in markets that are fully mature — it happens in markets where technology is still fundamentally reshaping how an industry works. Real estate, for all its size, remains one of the least digitized of all major industries.</p>
+      <p>For iBoard Living, the technology layer is not just a tool — it is the primary value driver. The platform model only works if the technology makes the booking, management, and communication experience meaningfully better than the alternative (WhatsApp groups, walk-in inquiries, cash payments). Here is how the tech stack should be conceptualized.</p>
+    </div>
+
+    <div class="three-col">
+      <div class="card">
+        <div class="card-icon">🏠</div>
+        <h4>Listing & Discovery Marketplace</h4>
+        <p>Search, filter, compare, and book student rooms and relocation accommodation. Must support rich property data (photos, floorplans, amenities), geo-search near universities, real-time availability, and instant booking or request-to-book flows. Comparable platforms: Lamudi (PH listings), Dot Property, PropertyGuru for commercial reference; Student.com and HousingAnywhere for student-specific UX benchmarks.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <h4>Rental Property Management System (RPMS)</h4>
+        <p>The landlord-side tool: lease management, rent collection, maintenance ticketing, occupancy tracking, and financial reporting. The property management software market is a USD 2.69B sector globally. In the Philippines, this market is essentially greenfield — most landlords have zero tools. AppFolio, Buildium, and Hemlane are global RPMS benchmarks; iBoard can build a simplified, mobile-first Philippine version.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💳</div>
+        <h4>Digital Payments & Fintech Integration</h4>
+        <p>Rent payment processing through GCash, Maya, bank transfer, and eventually installment plans or rent financing for students. Payment processing fees (typically 1.5–2.5%) represent an additional revenue stream on every transaction flowing through the platform. BNPL for rent deposits (typically 1–2 months upfront) could be a differentiating fintech product in a market where deposit friction is a major student pain point.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤖</div>
+        <h4>AI-Powered Matching & Recommendations</h4>
+        <p>Machine learning algorithms that match student profiles (university, budget, preferences, arrival date) with available inventory, reducing time-to-booking and improving occupancy rates for landlords. AI can also power dynamic pricing recommendations, tenant screening risk scoring, and predictive maintenance alerts — features that justify the management fee for high-value landlords.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h4>Analytics & Market Intelligence Dashboard</h4>
+        <p>Rental price trends by location, occupancy benchmarks, demand forecasting by university intake calendar — insights that make landlords smarter and more loyal to the platform. A data layer this deep doesn't exist in the Philippine market today. Sold as a premium SaaS feature or as part of the property management subscription, it becomes a unique market intelligence product that no competitor can replicate without scale.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔗</div>
+        <h4>B2B Corporate Booking Portal</h4>
+        <p>A white-labeled or dedicated interface for corporate HR teams and relocation management companies to search, book, approve, and track employee accommodation. Must support multi-user access, company billing consolidation, policy compliance (budget caps, approved neighborhoods), and integration with corporate travel management tools. This portal is what converts iBoard from a consumer marketplace to a B2B enterprise-grade platform.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Build vs. Buy Strategy</div>
+      <p>Given the current state of no-code/low-code PropTech infrastructure globally — Guesty, Hostaway, Rentals United, and numerous others offer white-label PMS solutions — iBoard Living does not need to build the entire stack from scratch. The smart strategy is to integrate best-in-class existing infrastructure (e.g., Stripe/GCash for payments, an existing open-source PMS for the landlord portal) and build differentiating layers on top: the Philippine-specific university integration, the local landlord onboarding experience, and the B2B corporate portal. This dramatically reduces time to market and burn rate.</p>
+    </div>
+
+    <div class="prose">
+      <h3>The RETech Context in the Philippines</h3>
+      <p>Philippine RETech is still in very early innings. The dominant property portals — Lamudi, Dot Property, and OLX (for informal listings) — offer basic listing functionality without booking, payment processing, or property management tools. There is no Zillow, no Rightmove equivalent, and certainly no student-specific managed platform. The most sophisticated PropTech players operating in the Philippines are the large developers (Ayala Land, SMDC, Megaworld) who have built their own customer portals — but these serve buyers and lessors in the premium segment, not the mass student market.</p>
+      <p>This means iBoard Living enters a genuine white space. There is no incumbent to displace. The competitive dynamic is one of market creation, not market share capture — a fundamentally different (and often faster) growth path.</p>
+    </div>
+  </div>
+</div>
+
+<!-- WORKFORCE HOUSING -->
+<div id="workforce" class="section">
+  <div class="container">
+    <div class="section-number">07 · Employee & Workforce Housing Extension</div>
+    <h2 class="section-title">Expanding to <span>Employee Housing</span></h2>
+    <p class="section-lead">Why the leap from student housing to workforce relocation is natural, validated by global precedent, and potentially the larger revenue opportunity.</p>
+
+    <div class="prose">
+      <p>One of iBoard Living's most strategically interesting characteristics is that its platform infrastructure is essentially sector-agnostic. The systems needed to source accommodation, manage listings, process payments, handle maintenance, and coordinate with property owners work equally well for a student booking a ₱8,000/month bedspacer and a corporate employee booking a ₱45,000/month furnished condo. The underlying logistics are identical; only the price point, lease length, and customer profile differ.</p>
+      <p>This creates a natural adjacency that several of the world's most successful housing platforms have already validated. National Corporate Housing, Synergy Corporate Housing, and SIRVA all started in one segment and expanded into adjacent workforce markets. In the student housing space, The Student Hotel (now The Social Hub) deliberately blurred the boundary between student residence and co-living for young professionals — recognizing that the transition from student to first-year professional represents merely a life-stage shift, not a fundamental change in accommodation needs.</p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div class="callout">
+          <div class="callout-title">BPO Sector Philippines — The B2B Corporate Opportunity</div>
+          <p>The Philippine BPO industry employs approximately 1.3 million people. Major BPO hubs include Bonifacio Global City, Ortigas Center, Cebu IT Park, and Davao. Companies like Accenture, IBM, JP Morgan, Concentrix, and Teleperformance regularly recruit and relocate talent from provincial Philippines and internationally. Each relocation event is a potential iBoard booking. A single enterprise relationship with a large BPO company could represent hundreds of annual bookings.</p>
+        </div>
+      </div>
+      <div>
+        <div class="callout yellow">
+          <div class="callout-title">OFW Return / Migrant Worker Housing</div>
+          <p>The Philippines has over 2 million Overseas Filipino Workers returning and transitioning at any given time. Many OFWs who previously worked abroad are reintegrating into the local economy or pursuing local education. They often need transitional accommodation as they resettle — and many OFWs who own property need someone to manage it for them. iBoard Living serves both sides of this dynamic simultaneously.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h3>The "Housing as a Service" Continuum</h3>
+      <p>The HaaS concept — borrowed from the broader "X-as-a-Service" tech lexicon — applies well to iBoard Living's vision. Rather than housing being a transaction (sign a lease, pay rent, move in), HaaS means housing is a managed service delivered with reliability, quality standards, and flexibility. The platform handles the complexity; the tenant experiences only the output. This positioning resonates especially with internationally mobile students and employees who don't know the local market, don't have local networks, and are willing to pay a modest premium for hassle-free setup.</p>
+      <p>Globally, the market is already moving in this direction. The global serviced apartment sector, predicted to be worth £183.6 billion by 2030, is being driven largely by Gen Z's demand for digital-first, flexible housing experiences. The GSAIR 2025 (Global Serviced Apartment Industry Report) explicitly identified increasing corporate relocation demand, Gen Z digital preferences, and AI-powered personalization as the three defining forces shaping the next five years — all precisely aligned with iBoard Living's positioning.</p>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Customer Segment</th>
+          <th>Average Monthly Rate</th>
+          <th>Avg Stay Length</th>
+          <th>Commission/Fee Revenue (est.)</th>
+          <th>Acquisition Channel</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Student (budget)</strong></td>
+          <td>₱5,000–10,000</td>
+          <td>10–12 months</td>
+          <td>₱6,000–12,000 LTV</td>
+          <td>University partnerships, SEO</td>
+        </tr>
+        <tr>
+          <td><strong>Student (premium/intl)</strong></td>
+          <td>₱15,000–25,000</td>
+          <td>12–24 months</td>
+          <td>₱18,000–60,000 LTV</td>
+          <td>International school referrals, agents</td>
+        </tr>
+        <tr>
+          <td><strong>BPO / Corporate Employee</strong></td>
+          <td>₱25,000–60,000</td>
+          <td>1–6 months</td>
+          <td>₱5,000–10,800/month</td>
+          <td>B2B corporate contracts</td>
+        </tr>
+        <tr>
+          <td><strong>Expat / Long-term Relocator</strong></td>
+          <td>₱40,000–100,000</td>
+          <td>12+ months</td>
+          <td>₱48,000–240,000 LTV</td>
+          <td>Expat networks, relocation firms</td>
+        </tr>
+        <tr>
+          <td><strong>Medical Professional (OFW return)</strong></td>
+          <td>₱15,000–35,000</td>
+          <td>3–6 months</td>
+          <td>₱5,400–12,600</td>
+          <td>Healthcare institution partnerships</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- COMPETITION -->
+<div id="competition" class="section">
+  <div class="container">
+    <div class="section-number">08 · Competitive Landscape</div>
+    <h2 class="section-title">Who's in <span>the Arena</span></h2>
+    <p class="section-lead">An honest look at global and local competitors, potential threats, and where iBoard Living's white space genuinely lies.</p>
+
+    <div class="prose">
+      <h3>Global Competitors in Student Housing Platforms</h3>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Founded</th>
+          <th>Model</th>
+          <th>Coverage</th>
+          <th>Relevance as Competitor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Student.com</strong></td>
+          <td>2011 (UK)</td>
+          <td>PBSA marketplace + commission</td>
+          <td>400+ cities, 30+ countries</td>
+          <td><span class="badge badge-yellow">Medium — Not yet in PH</span></td>
+        </tr>
+        <tr>
+          <td><strong>Amber Student</strong></td>
+          <td>2016 (India)</td>
+          <td>Student housing aggregator</td>
+          <td>UK, US, India, Australia</td>
+          <td><span class="badge badge-yellow">Medium — SE Asia expansion risk</span></td>
+        </tr>
+        <tr>
+          <td><strong>HousingAnywhere</strong></td>
+          <td>2009 (Netherlands)</td>
+          <td>Mid-long term rental marketplace</td>
+          <td>Europe-focused</td>
+          <td><span class="badge badge-green">Low — Regional focus</span></td>
+        </tr>
+        <tr>
+          <td><strong>Unilodgers</strong></td>
+          <td>2014 (UK)</td>
+          <td>Student accommodation search</td>
+          <td>Global PBSA focus</td>
+          <td><span class="badge badge-green">Low — PBSA-heavy, not PH</span></td>
+        </tr>
+        <tr>
+          <td><strong>Airbnb / Booking.com</strong></td>
+          <td>2008 / 1996</td>
+          <td>Broad accommodation marketplace</td>
+          <td>Global</td>
+          <td><span class="badge badge-yellow">Medium — Not student-specific</span></td>
+        </tr>
+        <tr>
+          <td><strong>Lamudi Philippines</strong></td>
+          <td>2013 (PH)</td>
+          <td>Property listings portal</td>
+          <td>Philippines</td>
+          <td><span class="badge badge-yellow">Medium — Not managed/student</span></td>
+        </tr>
+        <tr>
+          <td><strong>OLX Philippines</strong></td>
+          <td>—</td>
+          <td>C2C classifieds including rentals</td>
+          <td>Philippines</td>
+          <td><span class="badge badge-green">Low — Quality gap opportunity</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="prose">
+      <h3>iBoard Living's Genuine Competitive Moats</h3>
+      <p>The honest assessment of iBoard Living's competitive position is that its primary moat is timing and local execution rather than technology barriers. The technology needed to build this platform exists and is available to any well-funded competitor. What takes time to replicate is the supply-side network (landlord relationships, managed inventory), the demand-side trust (university partnerships, student community trust), and the institutional relationships (BPO corporate contracts).</p>
+      <p>If iBoard Living can build these relationships over the next 2–3 years before a well-funded regional player (like Student.com, Amber, or a local conglomerate) enters aggressively, the switching costs embedded in long-term management agreements and corporate procurement relationships become the durable competitive advantage. This is why speed of execution matters enormously in the window between now and 2027.</p>
+    </div>
+
+    <div class="callout dark">
+      <div class="callout-title">Strategic Warning: The "Big Player Entry" Risk</div>
+      <p>The single most important competitive risk for iBoard Living is that a well-capitalized regional or global player (Amber Student, PropertyGuru, or an Ayala/SM conglomerate-backed venture) recognizes the same opportunity and enters the Philippine market with significantly more capital and brand equity. The mitigation is to build deep enough supply and institutional relationships quickly enough that any newcomer faces a chicken-and-egg bootstrapping challenge that iBoard has already solved.</p>
+    </div>
+  </div>
+</div>
+
+<!-- OUTLOOK -->
+<div id="outlook" class="section">
+  <div class="container">
+    <div class="section-number">09 · 10-Year Outlook, Risks &amp; Recommendations</div>
+    <h2 class="section-title">The Road to <span>2035</span></h2>
+    <p class="section-lead">Where the market is going, what iBoard Living needs to do to be on the right side of it, and the honest risks that could derail even a well-executed plan.</p>
+
+    <div class="prose">
+      <h3>The 2025–2035 Macro Tailwinds</h3>
+      <p>The structural forces driving student housing and relocation accommodation demand are all pointing in the same direction for the coming decade. International student mobility is projected to exceed 10 million students annually by 2030 — up from 6.9 million in 2024. Higher education enrollment globally reached 264 million in 2025 and will keep climbing as the global middle class expands. The Philippines population, at 121 million with a median age of 25, is in the sweet spot of demographic youth that generates structural student housing demand for decades.</p>
+      <p>On the PropTech side, the acceleration of AI adoption in property management — predictive maintenance, AI-powered tenant screening, automated lease generation — is lowering the operational cost of managing a large housing inventory dramatically. What today requires a human property manager for every 30–50 units could, by 2030, be managed at 100–200 units per human operator through AI tools. This makes the managed property model more scalable and more profitable as technology matures.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">2015–2020 · THE FOUNDATION YEARS (Retrospective)</div>
+        <div class="timeline-text"><strong>What happened:</strong> PBSA emerged as an institutional asset class globally. Student.com, Amber, and HousingAnywhere achieved scale in developed markets. Southeast Asia remained essentially untouched by organized student housing. Philippine boarding houses continued operating informally with zero technology adoption.</div>
+      </div>
+      <div class="timeline-item yellow">
+        <div class="timeline-year">2020–2024 · PANDEMIC DISRUPTION & RECOVERY</div>
+        <div class="timeline-text"><strong>What happened:</strong> COVID temporarily collapsed physical student housing demand globally. But recovery was rapid and strong — international student numbers rebounded to record levels by 2024. The Philippines' BPO sector accelerated as remote work normalized globally, paradoxically increasing local office presence of international firms in Manila and Cebu. PropTech VC investment hit $12B+ globally.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2025–2027 · THE CRITICAL ENTRY WINDOW (NOW)</div>
+        <div class="timeline-text"><strong>What needs to happen for iBoard Living:</strong> Build core marketplace platform, onboard first 500–1,000 landlord relationships in Manila and Cebu, secure 2–3 BPO corporate partnerships, launch RPMS product for landlords. Establish brand recognition in key university clusters. Hit ₱10–20M annual revenue to demonstrate unit economics.</div>
+      </div>
+      <div class="timeline-item yellow">
+        <div class="timeline-year">2027–2030 · REGIONAL EXPANSION PHASE</div>
+        <div class="timeline-text"><strong>Projected trajectory:</strong> Global PBSA market approaching $65.8B. Asia Pacific student accommodation growing at 8.3% CAGR. iBoard Living should, by this point, be operating across 3–5 Philippine cities and beginning to explore Southeast Asian expansion (Vietnam, Indonesia, or Malaysia as natural adjacencies). B2B corporate housing revenue should exceed marketplace commission revenue.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2030–2035 · MATURATION & PLATFORM LEADERSHIP</div>
+        <div class="timeline-text"><strong>Target state:</strong> iBoard Living has built a regional student and relocation housing platform operating across Southeast Asia with a managed inventory of 10,000+ units, strong institutional relationships, a profitable SaaS business, and proprietary data assets that make the platform's matching algorithms and market intelligence irreplaceable. Global PropTech market is approaching $200B. The company could at this stage attract strategic acquisition interest from a global PBSA operator or a regional real estate conglomerate.</div>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h3>Risk Assessment</h3>
+    </div>
+
+    <div class="risk-grid">
+      <div class="risk-item high">
+        <div class="risk-label">⬤ HIGH RISK</div>
+        <div class="risk-title">Regulatory Changes in Foreign Student Visas</div>
+        <div class="risk-desc">US immigration policy shifts in 2024–2025 have redirected student flows globally. If Philippine visa or foreign ownership rules change, international student demand could shift. Mitigation: diversify across domestic and international student segments.</div>
+      </div>
+      <div class="risk-item high">
+        <div class="risk-label">⬤ HIGH RISK</div>
+        <div class="risk-title">Well-Capitalized Competitor Entry</div>
+        <div class="risk-desc">A regional player entering PH with significant capital could acquire supply faster than iBoard. Mitigation: move quickly, lock in exclusive or preferred-partner landlord agreements, build university partnerships that create switching costs.</div>
+      </div>
+      <div class="risk-item medium">
+        <div class="risk-label">◑ MEDIUM RISK</div>
+        <div class="risk-title">Natural Disaster & Climate Risk (Philippines)</div>
+        <div class="risk-desc">The Philippines experiences 20+ typhoons annually. Properties in Visayas and Mindanao face elevated risk. Mitigation: insurance products, geographic diversification, climate-resilient property standards.</div>
+      </div>
+      <div class="risk-item medium">
+        <div class="risk-label">◑ MEDIUM RISK</div>
+        <div class="risk-title">Affordability Squeeze for Students</div>
+        <div class="risk-desc">If platform fees push rental costs higher without commensurate quality improvements, students may resist the platform model. Mitigation: ensure tangible quality improvement and convenience benefits justify any price increment.</div>
+      </div>
+      <div class="risk-item medium">
+        <div class="risk-label">◑ MEDIUM RISK</div>
+        <div class="risk-title">BPO Sector Automation/Displacement</div>
+        <div class="risk-desc">Long-term AI risk to the Philippine BPO sector could reduce corporate employee relocation volumes. Mitigation: mid-term horizon (5+ years before material impact), and even if BPO shrinks, domestic student and OFW markets remain strong independent demand bases.</div>
+      </div>
+      <div class="risk-item low">
+        <div class="risk-label">◎ LOW RISK</div>
+        <div class="risk-title">Technology Build/Integration Risk</div>
+        <div class="risk-desc">Given the maturity of white-label PropTech infrastructure globally, technology execution risk is relatively low if the team chooses a build-on-existing-infrastructure strategy rather than a full custom build.</div>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h3>Strategic Recommendations</h3>
+      <p><strong>1. Own the university relationship, not just the tenant.</strong> The most durable student housing platforms in the world — Unite Students in the UK, American Campus Communities in the US — derive their competitive strength from university partnerships, not just consumer brand equity. iBoard Living should proactively approach CHED and individual university administrations with a student welfare value proposition (verified listings, quality standards, tenant protection) that makes the platform the recommended off-campus housing solution.</p>
+      <p><strong>2. Make the landlord product extraordinary.</strong> In a fragmented market of small individual landlords, the platform that genuinely solves the landlord's problem — finding tenants reliably, collecting rent without friction, handling maintenance requests — wins. The commission model only works if landlords stay on the platform; making the RPMS genuinely useful is the retention mechanism.</p>
+      <p><strong>3. Target the Indian medical student niche early.</strong> The ~15,000 Indian MBBS students in the Philippines are a high-value, underserved segment with strong willingness to pay for organized, quality accommodation. They also have strong community networks — word-of-mouth in this segment spreads fast. A focused campaign to become the default accommodation solution for this community provides an early revenue-dense beachhead.</p>
+      <p><strong>4. Build the corporate housing B2B pipeline in parallel.</strong> Don't wait until the consumer marketplace is "ready" to pursue corporate relationships. BPO HR teams are sophisticated buyers who can be engaged through professional sales channels (HR conferences, LinkedIn, direct outreach) even in the platform's early stages. Early corporate contracts, even at below-market terms, provide the cash flow and social proof that accelerates everything else.</p>
+      <p><strong>5. Treat data as a strategic asset from day one.</strong> Every booking, every search query, every landlord upload, every pricing data point that flows through iBoard Living's platform is a proprietary data asset. Rental price indices by university, demand curves by semester, vacancy rates by neighborhood — this data, if systematically collected and protected, becomes a product (market intelligence subscriptions for developers, investors, and institutions) and a competitive moat that is impossible to replicate without scale.</p>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- FOOTER WITH REFERENCES -->
+<footer class="footer" id="references">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">iBoard <span>Living</span></div>
+        <p>Market Research Report<br>Student Housing as a Service · Relocation Accommodation Service · PropTech Marketplace</p>
+        <br>
+        <p>Prepared: April 2025<br>Scope: Global · Asia Pacific · Philippines<br>Horizon: 2015–2035</p>
+        <br>
+        <p style="color: rgba(255,255,255,0.4);">This report synthesizes publicly available market research, news, and data from the sources listed. All figures should be verified against primary sources before making investment decisions. Market projections are estimates from third-party research firms and carry inherent uncertainty.</p>
+      </div>
+      <div>
+        <h5>References &amp; Data Sources</h5>
+        <div class="footer-refs">
+          <div><a href="https://www.marketreportsworld.com/market-reports/student-housing-market-14722108" target="_blank">1. Market Reports World — Global Student Housing Market 2025–2034</a></div>
+          <div><a href="https://www.grandviewresearch.com/industry-analysis/student-accommodation-market-report" target="_blank">2. Grand View Research — Student Accommodation Market 2025–2033</a></div>
+          <div><a href="https://dataintelo.com/report/global-pbsa-market" target="_blank">3. Dataintelo — Global PBSA Market Report 2025–2033</a></div>
+          <div><a href="https://straitsresearch.com/report/student-accommodation-market" target="_blank">4. Straits Research — Student Accommodation Market Report 2025</a></div>
+          <div><a href="https://research.com/education/student-housing-statistics" target="_blank">5. Research.com — 82 Student Housing Statistics: 2026 Data & Insights</a></div>
+          <div><a href="https://www.industryresearch.biz/market-reports/student-housing-market-104659" target="_blank">6. IndustryResearch.biz — Student Housing Market Report 2034</a></div>
+          <div><a href="https://growthmarketreports.com/report/student-housing-development-market" target="_blank">7. Growth Market Reports — Student Housing Development Market 2033</a></div>
+          <div><a href="https://www.imarcgroup.com/proptech-market" target="_blank">8. IMARC Group — Global PropTech Market Report 2025–2033</a></div>
+          <div><a href="https://www.precedenceresearch.com/proptech-market" target="_blank">9. Precedence Research — Global PropTech Market 2025–2035</a></div>
+          <div><a href="https://www.imarcgroup.com/property-management-software-market" target="_blank">10. IMARC Group — Property Management Software Market 2025–2033</a></div>
+          <div><a href="https://growthmarketreports.com/report/corporate-housing-market" target="_blank">11. Growth Market Reports — Global Corporate Housing Market 2025–2033</a></div>
+          <div><a href="https://www.grandviewresearch.com/industry-analysis/serviced-apartment-market-report" target="_blank">12. Grand View Research — Serviced Apartment Market 2025–2033</a></div>
+          <div><a href="https://www.businessresearchinsights.com/market-reports/relocation-management-service-market-117754" target="_blank">13. Business Research Insights — Relocation Management Service Market 2033</a></div>
+          <div><a href="https://www.relocatemagazine.com/serviced-apartments-corporate-relocation-genz-ai-legislation-investment-trends-gsair-1025" target="_blank">14. Relocate Magazine — GSAIR 2025: Corporate Relocation Trends</a></div>
+          <div><a href="https://www.6wresearch.com/industry-report/philippines-student-accommodation-market" target="_blank">15. 6W Research — Philippines Student Accommodation Market 2025–2031</a></div>
+          <div><a href="https://monitor.icef.com/2024/04/market-snapshot-a-guide-to-international-student-recruitment-in-the-philippines/" target="_blank">16. ICEF Monitor — Guide to International Student Recruitment in the Philippines (2024)</a></div>
+          <div><a href="https://en.wikipedia.org/wiki/Higher_education_in_the_Philippines" target="_blank">17. Wikipedia — Higher Education in the Philippines (CHED data)</a></div>
+          <div><a href="https://cpbrd.congress.gov.ph/wp-content/uploads/2024/10/FF2024-18-Phil-Higher-Education.pdf" target="_blank">18. Philippine Congress — Higher Education Facts & Figures 2024</a></div>
+          <div><a href="https://www.raysolute.com/philippines-student-housing-market-report-2026.html" target="_blank">19. RAYSolute — Philippines Student Housing Market Report 2026</a></div>
+          <div><a href="https://borgenproject.org/philippines-national-housing-authority/" target="_blank">20. Borgen Project — Philippines National Housing Authority & Population Growth (2025)</a></div>
+          <div><a href="https://www.savills.com/prospects/sectors-education-hungry-asia-boosts-prospects-for-student-housing.html" target="_blank">21. Savills — Education-Hungry Asia Boosts Prospects for Student Housing</a></div>
+          <div><a href="https://www.savills.com/prospects/sectors-asia-pacific-student-housing-sparks-investor-interest.html" target="_blank">22. Savills — Asia Pacific Student Housing Sparks Investor Interest</a></div>
+          <div><a href="https://www.mordorintelligence.com/industry-reports/asia-pacific-student-accommodation-market" target="_blank">23. Mordor Intelligence — Asia Pacific Student Accommodation Market 2025–2030</a></div>
+          <div><a href="https://www.theaseandeveloper.com/news/2025/05/15/australian-student-housing-market-are-academic-political-economic-factors-driving" target="_blank">24. ASEAN Developer — Australian Student Housing Market: Factors Driving Growth</a></div>
+          <div><a href="https://www.cbre.com/insights/reports/asia-pacific-real-estate-market-outlook-2025" target="_blank">25. CBRE — Asia Pacific Real Estate Market Outlook 2025</a></div>
+          <div><a href="https://www.pwc.com/sg/en/publications/emerging-trends-in-real-estate-apac.html" target="_blank">26. PwC/ULI — Emerging Trends in Real Estate Asia Pacific 2026</a></div>
+          <div><a href="https://www.globalpropertyguide.com/asia/philippines/price-history" target="_blank">27. Global Property Guide — Philippines Residential Property Market 2026</a></div>
+          <div><a href="https://bambooroutes.com/blogs/news/philippines-housing-prices" target="_blank">28. Bamboo Routes — Housing Prices in the Philippines 2026</a></div>
+          <div><a href="https://guestlyhomes.com/blog/corporate-serviced-accommodation/" target="_blank">29. Guestly Homes — Ultimate Guide to Corporate Serviced Accommodation 2025</a></div>
+          <div><a href="https://gmsmobility.com/blog/what-is-corporate-housing/" target="_blank">30. GMS Mobility — What Is Corporate Housing? (2024)</a></div>
+          <div><a href="https://www.futuremarketinsights.com/reports/proptech-market" target="_blank">31. Future Market Insights — PropTech Market 2025–2035</a></div>
+          <div><a href="https://www.landbase.com/blog/fastest-growing-proptech-companies" target="_blank">32. Landbase — 15 Fastest Growing PropTech Companies 2024–2025</a></div>
+          <div><a href="https://dataintelo.com/report/corporate-relocation-service-market" target="_blank">33. Dataintelo — Corporate Relocation Service Market 2025–2033</a></div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      © 2025 iBoard Living Market Research. All data sourced from third-party research organizations and publicly available information. Prepared as strategic market intelligence — not investment advice. Market figures represent analyst estimates and vary by source and methodology.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
